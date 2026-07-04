@@ -1,57 +1,107 @@
 # Basic Firewall Configuration with UFW
 
-## Objective
+![Platform](https://img.shields.io/badge/Platform-Linux-green)
+![Firewall](https://img.shields.io/badge/Firewall-UFW-blue)
+![Shell](https://img.shields.io/badge/Shell-Bash-orange)
+![Security](https://img.shields.io/badge/Category-Network%20Security-red)
 
-This project demonstrates how to configure a basic firewall on a Linux system using UFW (Uncomplicated Firewall). The firewall is configured to allow SSH connections while denying HTTP traffic.
+---
 
-## Tools Used
+## 📸 Project Preview
 
-* Ubuntu/Kali Linux
-* UFW (Uncomplicated Firewall)
-* Bash Shell
+### Firewall Status
 
-## Steps Performed
+![Firewall Status](screenshots/ufw_status.png)
 
-1. Updated the package list.
-2. Installed UFW.
-3. Allowed SSH traffic (port 22).
-4. Denied HTTP traffic (port 80).
-5. Enabled the firewall.
-6. Verified the firewall configuration using `sudo ufw status verbose`.
+---
 
-## Commands Used
+## 📖 Project Overview
+
+This project demonstrates how to configure a basic Linux firewall using **UFW (Uncomplicated Firewall)**.
+
+The firewall is configured to:
+
+- Allow SSH connections (Port 22)
+- Block HTTP traffic (Port 80)
+- Enable and verify firewall protection
+
+This project was completed in a Linux environment for cybersecurity internship training.
+
+---
+
+## 🎯 Objective
+
+- Install UFW
+- Configure firewall rules
+- Allow SSH
+- Deny HTTP
+- Enable firewall
+- Verify configuration
+
+---
+
+## 🛠 Tools Used
+
+- Kali Linux
+- UFW (Uncomplicated Firewall)
+- Bash
+- Terminal
+
+---
+
+## ⚙ Commands Used
 
 ```bash
 sudo apt update
 sudo apt install ufw -y
 sudo ufw allow ssh
 sudo ufw deny http
-sudo ufw --force enable
+sudo ufw enable
 sudo ufw status verbose
 ```
 
-## Expected Output
+---
 
+## 🔥 Firewall Rules
+
+| Service | Action |
+|----------|--------|
+| SSH (22/tcp) | Allow |
+| HTTP (80/tcp) | Deny |
+
+---
+
+## 📂 Project Structure
+
+```text
+Basic-UFW-Firewall
+│── README.md
+│── ufw_configuration.sh
+└── screenshots
+    └── ufw_status.png
 ```
-Status: active
 
-To                         Action      From
---                         ------      ----
-22/tcp                     ALLOW       Anywhere
-80/tcp                     DENY        Anywhere
-```
+---
 
-## Project Files
+## 📚 Learning Outcomes
 
-* `ufw_configuration.sh` – Bash script that installs and configures UFW.
-* `README.md` – Documentation for the project.
-* `screenshots/` – Contains the screenshot of the firewall status.
+- Learned Linux firewall management.
+- Configured inbound firewall rules.
+- Verified firewall status.
+- Understood how UFW protects Linux systems.
 
-## Learning Outcome
+---
 
-Through this project, I learned how to:
+## 🛡 Skills Demonstrated
 
-* Install and configure UFW.
-* Allow and block network ports.
-* Enable and verify firewall rules.
-* Perform basic firewall management on a Linux system.
+- Linux Administration
+- Firewall Configuration
+- UFW
+- Bash Scripting
+- Network Security
+
+---
+
+## 📌 Disclaimer
+
+This project was performed in a controlled lab environment for educational purposes only.
